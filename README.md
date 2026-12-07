@@ -44,12 +44,12 @@ Each layer was checked before the next one used it, and the same torque term is 
 - **Convergence:** the edge mode converges at second order in cell size toward about 3.29 GHz (full-length device). The 5 nm production mesh gives 2.93 GHz, about 11 percent below that limit, so absolute frequencies are good to roughly ten percent.
 - **Threshold:** growth rates of -0.070, +0.248 and +0.549 per ns at 1.2, 1.6 and 2.0 mA give a threshold of about 1.29 mA. The macrospin estimate with the average current density is 1.48 mA.
 - **Auto-oscillation at 2.0 mA:** the amplitude grows for about 12 ns, then saturates near 2.8 GHz, with harmonics. The oscillation sits in two lobes at the edges of the neck, about 150 nm apart.
-- **Phase:** the two lobes differ in phase by about -77 degrees. This comes from one run with one seed, so it is a question to test, not a result.
+- **Phase:** the two lobes differ in phase by about -77 degrees. This comes from one run with one seed, so it was used as a test, not a final result.
 - **BLS-like map:** with a 360 nm spot, the two lobes merge into one bright region.
 
 ## Figures
 
-Figures are in the `figures/` folder (adjust the paths if yours differ).
+Figures are in the `figures/` folder.
 
 ![Geometry, current density and graded damping](figures/l1_geometry.png)
 ![Edge-mode convergence](figures/edge_mode_convergence.png)
