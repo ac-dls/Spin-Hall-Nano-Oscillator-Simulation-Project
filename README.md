@@ -51,12 +51,6 @@ Each layer was checked before the next one used it, and the same torque term is 
 
 Figures are in the `figures/` folder.
 
-![Geometry, current density and graded damping](figures/l1_geometry.png)
-![Edge-mode convergence](figures/edge_mode_convergence.png)
-![Threshold](figures/sot_threshold.png)
-![Mode map and BLS-like map](figures/l1_sot_mode.png)
-![Phase map](figures/l1_sot_phase.png)
-
 ## Requirements
 
 - Python 3
