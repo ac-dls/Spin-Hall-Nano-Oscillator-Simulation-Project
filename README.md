@@ -1,6 +1,6 @@
 # Spin Hall Nano-Oscillator Simulation Project
 
-A small, layered simulation of a spin Hall nano-oscillator (SHNO), written in Python and run on a laptop CPU. It goes from a single-spin (macrospin) model to a micromagnetic nano-constriction, adds spectral and mode analysis, and ends with a simple forward model of a micro-focused Brillouin light scattering (BLS) measurement.
+This project is a small, layered simulation of a spin Hall nano-oscillator (SHNO), written in Python and run on CPU using magnum.np. It goes from a single-spin (macrospin) model to a micromagnetic nano-constriction, adds spectral and mode analysis, and ends with a simple forward model of a micro-focused Brillouin light scattering (BLS) measurement.
 
 I built it as a learning project to understand how spin-orbit torque drives auto-oscillations, and to find out, by checking every layer against known limits, where the model can and cannot be trusted. It is not a prediction for a specific device (see [Limitations](#limitations)).
 
